@@ -18,7 +18,7 @@
 | Servo kablosu    | Bağlandığı yer          |
 | ---------------- | ----------------------- |
 | Turuncu (sinyal) | ESP32 GPIO 18           |
-| Kırmızı (+)      | 5V (şimdilik ESP32'den) |
+| Kırmızı (+)      | 5V  |
 | Kahverengi (GND) | Ortak GND               |
 
 Servo hareket aralığı yazılımla sınırlandırılmıştır: **20°** (en yukarı) – **120°** (en aşağı), başlangıç konumu **70°**.
