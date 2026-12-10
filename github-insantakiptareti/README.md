@@ -41,7 +41,7 @@ Görüntü işleme bilgisayarda yapılır. Bilgisayar, hedefin ekran merkezinden
 | MG996R servo (180°) | Y ekseni, yukarı/aşağı | Açı aralığı 20° (yukarı) – 120° (aşağı) |
 | Logitech C260 webcam | Görüntü alma | Bilgisayara USB ile bağlı |
 | 12V adaptör | Step motor ve sürücü beslemesi | |
-| LM2596 voltaj düşürücü (5V) | Servo beslemesi için | Şu an devre dışı, bkz. [sorunlar](docs/sorunlar-ve-cozumler.md) |
+| LM2596 voltaj düşürücü (5V) | Servo beslemesi için | 
 | Kondansatör | Sürücü giriş gerilimini dengeler | |
 | Breadboard, jumper kablolar | Bağlantılar | |
 
