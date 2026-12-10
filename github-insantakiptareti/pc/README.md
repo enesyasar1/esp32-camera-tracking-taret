@@ -1,6 +1,5 @@
 # Bilgisayar Kodu (Python)
 
-Masaüstündeki `taret_pc` klasöründeki `.py` dosyalarını buraya kopyala.
 
 Ana dosyanın adı `main.py` değilse, ana README'deki çalıştırma komutunu da ona göre düzelt.
 
