@@ -1,7 +1,5 @@
 # ESP32 Kodu (Arduino)
 
-ESP32'ye yüklediğin Arduino kodunu bu klasöre **`taret_esp32.ino`** adıyla kaydet.
-
 > Arduino IDE, `.ino` dosyasının adının bulunduğu klasörün adıyla aynı olmasını ister. Bu yüzden adı `taret_esp32.ino` olmalı.
 
 ## Gerekli kütüphaneler
