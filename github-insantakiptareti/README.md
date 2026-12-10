@@ -4,7 +4,7 @@ Kameradan gelen görüntüde insanı tespit edip ona kilitlenen, iki eksende dö
 
 Görüntü işleme bilgisayarda yapılır. Bilgisayar, hedefin ekran merkezinden ne kadar uzakta olduğunu hesaplar ve bu bilgiyi USB (seri port) üzerinden ESP32'ye gönderir. ESP32 de motorları çevirerek hedefi ekranın ortasına getirmeye çalışır.
 
-![Taret](fotograflar/1.jpg)
+![Taret](fotograflar/1.1.png)
 <!-- Fotoğrafı fotograflar/sonuc/ klasörüne "taret.jpg" adıyla koyunca burada görünecek -->
 
 ---
