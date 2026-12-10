@@ -1,6 +1,6 @@
 # 3D Model Dosyaları
 
-STL dosyalarını bu klasöre koy.
+
 
 | Dosya | Parça |
 |---|---|
